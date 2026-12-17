@@ -1,16 +1,37 @@
-## Hi there 👋
+# $$\mathsf{\color{#ac9700}⠀⠀⠀⠀⠀⏖ \color{#00314a} ⠀ ꧖ \color{#310e00} \color{#675327}⠀ .⠀⠀𓏵 \color{#ceb607} ⠀ ⠀⠀⠀・ 🪇*⠀⠀\color{#ac9700}⠀⠀ ┊︎⠀\color{#310e00}⠀.\color{#00314a}⠀⠀᠀ \color{#ac9700}⠀⠀ ؄ \color{ceb607}⠀" }$$
+<p align="center"> 
+<img width="690" height="415" alt="Odysseyduo" src="https://i.pinimg.com/736x/07/06/99/070699c46dcf482bc3d876f5addc6a07.jpg" />
+ </p>
+<div align="center">
+<table><tr><td> 
+  $$\mathsf{\color{#92bca4} *-'⠀\color{#92bca4}〈 \color{##92bca4}⠀↪⠀\color{#00314a} so8 \color{##00314a}  ︎ \color{##00314a}  '- \color{##00314a} he/they⠀\color{#675327}  8w7  \color{#675327}  ︎ \color{#675327}choleric \color{#675327}|-' \color{#ac9700}c*h \color{#ac9700}ENFP \color{#ceb607}⠀"⠀\color{#ceb607} -' \color{#00314a}w2i \color{#00314a}  ︎ \color{#00314a}duo only!!! \color{#ceb607}Pansexual \color{#ceb607}┊︎⠀\color{#ac9700} non-binary \color{#ac9700} *-. \color{#675327} zodiac sign: Lion \color{#675327} ⏖ \color{#00314a} b-day: 15th August \color{#92bca4}⠀''⠀\color{#92bca4}〉\color{#92bca4}・}$$
+  </td></tr></table> 
+ 
+ ೀ ╰ ![Birds Visitors](https://visitor-badge.laobi.icu/badge?page_id=kefir&left_text=birds%20!!!&left_color=%23348532&right_color=%231fa5b7&query_only=true)
+ ╮. ࿔ .
 
-<!--
-**Kefirchkee3/Kefirchkee3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center">
+ 
+ <img alt="out" src="https://github.com/user-attachments/assets/d82bb014-e27d-41fd-8110-418d5a84edcf" />
+" />
+ 
+ ᛝ Tell me your, $$\mathsf{\color{#c5cc5e}n \color{#488522} a \color{#008f6f}m \color{#005561}e}$$ -' 
+ </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+  <details> 
+<summary><b> M Y S W E E T Y !!!</b></summary> 
+  *' My bbf !!! <a href="https://github.com/etoolivka">@etoolivka</a> - 
+  
+  ⠀꧖ <img width="140" height="98" alt="изображение-Photoroom(3)" src="https://i.pinimg.com/736x/19/60/99/1960996f7377b843682226fe64957eb3.jpg" /> ᠀ 
+  
+ ⠀ ᛝ-.       * ࿔-
+ ⠀
+ ⠀<p align="center">
+ 
+  <img alt="out (1)" src="https://github.com/user-attachments/assets/5a6054b6-f809-424b-8b51-e71b6448f41f" />
+  </p>
+.⠀⠀𓏵︎︎︎︎ ⠀⠀⠀ ⠀⠀⠀⏖   ⠀꧖
+
+<br>
